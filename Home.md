@@ -1,0 +1,1 @@
+nuestro programa nos permitiria poder agregar, modificar e eliminar clientes del cual sabremos su nombre y su dni  y ademas poseen cuentas que tambien las podremos agregar, modificar e eliminar, ademas de que van a poseer nombre, el monto y del tipo que son (activo,pasivo,patrimonio neto, resultado negativo o resultado positivo)
